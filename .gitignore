@@ -1,0 +1,39 @@
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory for code coverage tools
+coverage/
+
+# Dependency directories
+node_modules/
+
+# Environment variables file
+.env
+config.env
+
+# Build directory
+dist/
+
+# Temporary files
+*.tmp
+*.swp
+
+# IDE-specific files
+.vscode/
+.idea/
+
+# Operating system generated files
+.DS_Store        # macOS
+Thumbs.db        # Windows
+
+consolidatedData.json

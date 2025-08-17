@@ -1,0 +1,6 @@
+{
+    "watch": ["."],
+    "ignore": ["controllers/logs"],
+    "ext": "js,json"
+  }
+  
